@@ -1,10 +1,14 @@
-# Chipotle (CMG) Driver-Based 3-Statement Model & FP&A Case Study
+# Why did Chipotle sell less than expected in 2025?
+
+**A three-statement financial model and FP&A case study of Chipotle (CMG)**
 
 **[View the project website →](https://ajaaypatil0108.github.io/chipotle-fpa-model/)**
 
-A fully linked income statement, balance sheet and cash flow model of Chipotle Mexican Grill, built by hand from the FY2025 Form 10-K. It includes a FY2025 budget-vs-actual variance bridge, a 2026–2027 forecast, a one-switch Base / Bull / Bear scenario engine, a Power BI dashboard and a written FP&A memo.
+In 2025, Chipotle sold $11.93B. That is $828M less than the target I set using its own forecast. New restaurants were not the problem: it opened 334, and I expected 330. The real reason is that restaurants already open sold 1.7% less than the year before. I expected them to sell 4% more.
 
-![Cover](docs/img/slide-01.png)
+To find out why, I built an Excel model by hand from Chipotle’s 2025 annual report (Form 10-K). It connects the company’s profit, its cash, and what it owns and owes. I can also switch between a bad, normal and good future to see what sales and profit could look like in 2027. The project also has a Power BI dashboard and a written FP&A memo.
+
+![Case study cover: Why did Chipotle sell less than expected in 2025? Answer: each restaurant sold less.](docs/img/og-why-2025.png)
 
 ## Key findings
 
