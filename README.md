@@ -10,15 +10,15 @@ To find out why, I built an Excel model by hand from Chipotle’s 2025 annual re
 
 ![Case study cover: Why did Chipotle sell less than expected in 2025? Answer: each restaurant sold less.](docs/img/og-why-2025.png)
 
-## Key findings
+## Key points
 
 | | |
 |---|---|
-| **−$828M (−6.5%)** | FY2025 revenue below a budget built from Chipotle's February 2025 guidance |
-| **−$699M** | of that gap from comparable sales (−1.7% actual vs. +4.0% budgeted); volume added $7M, other per-restaurant effects cost $135M |
-| **16.2%** | Operating margin, only 27 bps below the 16.5% budget |
-| **$14.38B** | 2027E revenue in the Base case; net income $1.75B |
-| **1.7×** | 2025 buybacks ($2.43B) vs. free cash flow ($1.45B) |
+| **−$828M** | Less in sales than I expected in 2025 (6.5% below my target) |
+| **−$699M** | Of that gap, the part from existing restaurants selling less. Their sales fell 1.7%, and I expected 4% growth. Other reasons cost $135M, and extra restaurants added $7M |
+| **$16 of every $100** | Left from sales after running costs (16.2% operating margin). I expected $16.50 |
+| **$14.38B** | My sales estimate for 2027 if things go normally, with $1.75B of profit |
+| **$2.43B** | Spent buying back its own shares in 2025. That is 1.7 times the $1.45B of spare cash it made (free cash flow) |
 
 **Why did I expect 4% growth?** In February 2025, Chipotle forecast low to mid-single-digit growth at existing restaurants. They had grown 7.4% in 2024, so I used 4%, toward the higher end. Even if I had assumed no growth, 2025 sales would still have been $338M short.
 
@@ -28,27 +28,27 @@ To find out why, I built an Excel model by hand from Chipotle’s 2025 annual re
 
 | File | What it is |
 |---|---|
-| [`model/Chipotle_3_Statement_Model.xlsx`](model/Chipotle_3_Statement_Model.xlsx) | Excel model: Goal, Historicals, Assumptions (scenario switch), Model, Dashboard data, Variance |
+| [`reports/Chipotle_FPA_Case_Study_Ajay_Patil.pdf`](reports/Chipotle_FPA_Case_Study_Ajay_Patil.pdf) | **Start here.** The whole story in 11 simple pages |
+| [`reports/Chipotle_FPA_Memo.pdf`](reports/Chipotle_FPA_Memo.pdf) | A 4-page written report (FP&A memo) in plain language |
+| [`model/Chipotle_3_Statement_Model.xlsx`](model/Chipotle_3_Statement_Model.xlsx) | The Excel model: past results, my assumptions, the forecast and the 2025 comparison |
 | [`powerbi/Chipotle_FPA_Dashboard.pbix`](powerbi/Chipotle_FPA_Dashboard.pbix) | Power BI dashboard with 8 DAX measures (opens in Power BI Desktop) |
-| [`reports/Chipotle_FPA_Case_Study_Ajay_Patil.pdf`](reports/Chipotle_FPA_Case_Study_Ajay_Patil.pdf) | 11-page visual case study |
-| [`reports/Chipotle_FPA_Memo.pdf`](reports/Chipotle_FPA_Memo.pdf) | Written FP&A memo: variance review, forecast, assumptions, sensitivities |
-| [`docs/`](docs/) | Source of the project website (GitHub Pages) |
+| [`docs/`](docs/) | The files behind the project website |
 
 ## How the model works
 
-1. **Actuals:** FY2023–FY2025 statements and restaurant counts from the FY2025 Form 10-K.
-2. **Revenue:** average restaurants × revenue per restaurant, which grows at the comparable-sales rate. Costs are a % of revenue.
-3. **Linked statements:** net income, capex, buybacks and working capital flow through an indirect-method cash flow; cash is the balancing item. The balance check is zero in every year and every scenario.
-4. **Scenarios:** one cell on the Assumptions tab (1 = Base, 2 = Bull, 3 = Bear) re-runs openings, comparable sales, cost ratios, tax rate and buybacks.
-5. **Variance:** the FY2025 bridge splits the revenue miss into volume, comparable-sales and other per-restaurant effects.
+1. **Start with real numbers.** Three years of results (2023–2025) from Chipotle's annual report.
+2. **Estimate sales.** Number of restaurants × sales at each one. Most costs are then set as a share of sales.
+3. **Connect everything.** Profit, cash, and what the company owns and owes are linked (the three financial statements). Change one input, and everything else updates. Both sides of the balance sheet match in every year.
+4. **Flip the switch.** One cell on the Assumptions tab changes the whole forecast: 1 = normal (Base), 2 = good (Bull), 3 = bad (Bear).
+5. **Compare and explain.** The Variance tab compares 2025 with my target and shows the reason for each part of the gap.
 
-Base-case 2026 openings (345), comparable sales (0%) and tax rate (25%) are tied to Chipotle's February 2026 guidance; 2027 drivers, capex, buybacks and cost ratios are my own assumptions. Leases, investments and other long-term items are held at 2025 levels, and EPS is not modeled.
+**Where the numbers come from:** for 2026, the 345 new restaurants, flat sales at existing restaurants and 25% tax rate are based on Chipotle's February 2026 forecast. The 2027 numbers, building costs, buybacks and running costs are my own estimates. To keep it simple, long-term leases, investments and other long-term items stay at 2025 levels, and I did not estimate earnings per share.
 
 ## Sources
 
-- Chipotle Mexican Grill [FY2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm)
-- [Q4 and full year 2025 results and 2026 outlook](https://newsroom.chipotle.com/2026-02-03-CHIPOTLE-ANNOUNCES-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS) (Feb 3, 2026)
-- [2025 outlook, Form 8-K exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1058090/000105809025000008/cmg-20250204xex991.htm) (Feb 4, 2025)
+- [Chipotle 2025 annual report (Form 10-K)](https://www.sec.gov/Archives/edgar/data/1058090/000105809026000009/cmg-20251231.htm)
+- [Full-year 2025 results and 2026 forecast](https://newsroom.chipotle.com/2026-02-03-CHIPOTLE-ANNOUNCES-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS) (Feb 3, 2026)
+- [2025 forecast (Form 8-K, exhibit 99.1)](https://www.sec.gov/Archives/edgar/data/1058090/000105809025000008/cmg-20250204xex991.htm) (Feb 4, 2025)
 
 ---
 
