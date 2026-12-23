@@ -20,7 +20,9 @@ To find out why, I built an Excel model by hand from Chipotle’s 2025 annual re
 | **$14.38B** | 2027E revenue in the Base case; net income $1.75B |
 | **1.7×** | 2025 buybacks ($2.43B) vs. free cash flow ($1.45B) |
 
-<p align="center"><img src="docs/img/slide-05.png" width="49%" alt="FY2025 revenue bridge"> <img src="docs/img/slide-07.png" width="49%" alt="Scenario engine"></p>
+**Why did I expect 4% growth?** In February 2025, Chipotle forecast low to mid-single-digit growth at existing restaurants. They had grown 7.4% in 2024, so I used 4%, toward the higher end. Even if I had assumed no growth, 2025 sales would still have been $338M short.
+
+<p align="center"><img src="docs/img/slide-05.png" width="49%" alt="Where the 2025 sales gap came from"> <img src="docs/img/slide-07.png" width="49%" alt="Three possible futures for 2027"></p>
 
 ## What's in this repository
 
